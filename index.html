@@ -1,0 +1,290 @@
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'abe1d94d16e58757537edd284699ef70',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/abe1d94d16e58757537edd284699ef70/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>रक्षा बंधन की हार्दिक शुभकामनाएं</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #8B4513;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            color: #FFD700;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .ad-space {
+            width: 100%;
+            max-width: 500px;
+            height: 60px;
+            background-color: rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFD700;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 450px;
+            margin: 5px auto;
+            position: relative;
+        }
+
+        .container {
+            background-color: rgba(139, 69, 19, 0.9);
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .firecracker {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        h1 {
+            color: #FFD700;
+            margin: 10px 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 22px;
+        }
+
+        .greeting-image {
+            width: 90%;
+            max-width: 350px;
+            margin: 5px auto;
+            animation: pulse 2s infinite;
+            border-radius: 8px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        .input-box {
+            margin: 10px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        input {
+            padding: 8px;
+            width: 80%;
+            border: none;
+            border-radius: 20px;
+            font-size: 14px;
+            text-align: center;
+            outline: none;
+            background-color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 8px;
+            color: #8B4513;
+        }
+
+        .share-btn {
+            background-color: #25D366;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 14px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 8px;
+            transition: all 0.3s;
+            font-weight: bold;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .share-btn:hover {
+            background-color: #128C7E;
+            transform: scale(1.03);
+        }
+
+        .message {
+            margin: 8px 0;
+            font-size: 14px;
+            line-height: 1.4;
+            animation: fadeIn 2s;
+            position: relative;
+            z-index: 1;
+            padding: 8px;
+            background-color: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .label {
+            font-size: 13px;
+            margin-bottom: 4px;
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .sender-message {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #FFD700;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+  
+    
+    <div class="main-container">
+        <div class="container">
+            <div class="firecracker" id="firecrackerContainer"></div>
+            
+            <h1>रक्षा बंधन की हार्दिक शुभकामनाएं</h1>
+            
+            <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZxM3JzcXZnbmsyaGVwMzR2YzY0Z29uNnY5cjU2c3JmdmR1cXAybiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TtULvubSDLgby1ibko/giphy.gif" alt="Raksha Bandhan Animation" class="greeting-image">
+            
+            <div id="senderGreeting"></div>
+            
+            <div class="message" id="greetingMessage">
+                नीचे अपना शुभ नाम लिखें और भेजें अपने प्रियजनों को
+            </div>
+            
+            <div class="input-box" id="inputBox">
+                <div class="label">आपका नाम / Your Name</div>
+                <input type="text" id="userName" placeholder="Enter your name here">
+                <button class="share-btn" onclick="shareOnWhatsApp()">WhatsApp पर भेजें</button>
+            </div>
+        </div>
+    </div>
+
+  
+
+    <script>
+        // Create firecrackers effect
+        function createFirecrackers() {
+            const container = document.getElementById('firecrackerContainer');
+            const colors = ['#FF0000', '#FFD700', '#FFA500', '#FFFF00', '#FFFFFF'];
+            
+            for (let i = 0; i < 25; i++) {
+                const cracker = document.createElement('div');
+                cracker.style.position = 'absolute';
+                cracker.style.width = '5px';
+                cracker.style.height = '5px';
+                cracker.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                cracker.style.borderRadius = '50%';
+                cracker.style.left = Math.random() * 100 + '%';
+                cracker.style.top = Math.random() * 100 + '%';
+                cracker.style.opacity = '0';
+                cracker.style.boxShadow = `0 0 8px 1px ${cracker.style.backgroundColor}`;
+                
+                const duration = Math.random() * 2 + 1.5;
+                const delay = Math.random() * 4;
+                
+                cracker.style.animation = `explode ${duration}s ${delay}s infinite`;
+                container.appendChild(cracker);
+            }
+            
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes explode {
+                    0% { opacity: 0; transform: scale(0); }
+                    20% { opacity: 1; transform: scale(1); }
+                    50% { transform: scale(${Math.random() * 1.5 + 0.8}); }
+                    80% { opacity: 0.8; }
+                    100% { opacity: 0; transform: scale(0); }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // Share on WhatsApp with just the link
+        function shareOnWhatsApp() {
+            const userName = document.getElementById('userName').value.trim();
+            
+            if (!userName) {
+                alert('कृपया अपना नाम दर्ज करें / Please enter your name');
+                return;
+            }
+            
+            const baseUrl = window.location.href.split('?')[0];
+            const shareLink = `${baseUrl}?from=${encodeURIComponent(userName)}`;
+            
+            // Only share the link in WhatsApp message
+            const message = `रक्षाबंधन की शुभकामनाएं: ${shareLink}`;
+            
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/?text=${encodedMessage}`;
+            
+            window.open(whatsappUrl, '_blank');
+        }
+        
+        // Check if page was opened from a shared link
+        function checkSharedLink() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const from = urlParams.get('from');
+            
+            if (from) {
+                const senderName = decodeURIComponent(from);
+                
+                // Display sender's greeting prominently
+                document.getElementById('senderGreeting').innerHTML = `
+                    <div class="sender-message">
+                        ${senderName} की तरफ से आपको रक्षाबंधन की हार्दिक शुभकामनाएं
+                    </div>
+                `;
+                
+                // Hide the default message
+                document.getElementById('greetingMessage').style.display = 'none';
+                
+                // Change the input box label
+                document.querySelector('.label').textContent = 'अपना नाम डालकर आगे भेजें';
+            }
+        }
+        
+        // Initialize when page loads
+        window.onload = function() {
+            createFirecrackers();
+            checkSharedLink();
+        };
+    </script>
+</body>
+</html>
+<script type="text/javascript">
+	atOptions = {
+		'key' : 'abe1d94d16e58757537edd284699ef70',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/abe1d94d16e58757537edd284699ef70/invoke.js"></script>
